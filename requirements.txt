@@ -1,0 +1,7 @@
+Flask==3.0.0
+Werkzeug==3.0.1
+pycryptodome==3.19.0
+Pillow==10.0.1
+opencv-python
+numpy
+qrcode[pil]
